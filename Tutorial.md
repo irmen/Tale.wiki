@@ -49,7 +49,7 @@ Either create a new file for your NPC or add them to a current file in the zones
 
 > from tale.base import Living
 
-> class my_npc(Living):
+> class My_npc(Living):
 >
 > 	def __init__(self):
 >
@@ -60,6 +60,8 @@ Back in your zones file, choose a room. For that room add the following import:
 > from zones.npc_file_name import my_npc
 
 And below, at an appropriate spot:
+
+> my_npc = My_npc(name="npc_name", gender="f", descr="npc description upon examination")
 
 > room.insert(my_npc, None)
 
